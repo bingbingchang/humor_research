@@ -92,3 +92,8 @@
 | N029-04 | [JiminyFckingCricket](https://www.reddit.com/r/talesfromtechsupport/comments/mxsy8j/comment/gvsk2gk/) | 低信任来源推荐人→改用权威来源→候选人完全相同但成本更高。权威来源重标记/第三方汇合，非严格找自己。 |
 | N029-05 | [jgo3](https://www.reddit.com/r/talesfromtechsupport/comments/jt83v2/comment/gc5azrh/) | 专业人员应全知的要求→原样应用于提出者→本人也无法达到。H058极端反证近邻＋标准对称反用；不验证拿破仑宠物史实。 |
 | N029-06 | [talking-owl](https://www.reddit.com/r/AskReddit/comments/mjhbx4/comment/gtaw64u/) | 容器看似耗尽→所剩恰好够用→唤起读者自己的具体生活画面。不要求增加资源，只要求刚好足够。微小愿望候选，未必引起笑声。 |
+| N030-01 | [NoobNoob030 · #10](https://www.v2ex.com/t/1260826#reply10) | 服装选择讨论：白衬衫除了容易弄脏，还把自己的肚子比成汤圆。由实用评价转为具象自嘲；H043 近邻、H020 近邻（跨域形象映射），并未继续推演。 |
+| N030-02 | [wqhui · #38](https://www.v2ex.com/t/1260812#reply38) | AI 编程讨论：一天完成过去几天的工作却记不住自己干了什么，将断续任务切换体验类比为刷了一天短视频。H020 异质框架嫁接；结果与主观参与感错位。机智类比，不算严格 H062。 |
+| N030-03 | [DeutschXP · #3](https://fast.v2ex.com/t/1260745#reply3) | 半自动邮件工作流讨论：作者假设 AI 接管简单任务、人工集中做困难任务后仅领取相应时段工资，余下时间另送外卖补收入。H037 制度逻辑恶意延伸近邻；节省时间转为额外谋生。假设性讽刺，不是实际用工案例或科学证据。 |
+| N030-04 | [Fuji_Kitakyusho · #2 (2003-12-11)](https://boards.straightdope.com/t/may-you-your-lines/218283) | 祝福征集帖第2楼：愿邪恶势力在来你家的路上迷路。宏大威胁与寻常导航失败交叉，H020 框架嫁接、H001 近邻（障碍微小但避免的后果不微小）。历史补采；未证实首创权。 |
+| N030-05 | [HappyComparison6695 (r/hiking)](https://vi.reddit.com/r/hiking/comments/1uq5quj/whats_the_weirdest_or_funniest_thing_youve_seen/ow5icka/) | 2026年7月7日主题历史补采。领队自述帮背包太重的学生分担饮水，第三天发现学生带着五磅电风扇，天气却寒冷下雨。H023 隐藏条件反转严格结构证据；H021 优先级反转近邻。幽默来自装备选择和后置揭示，不以学生痛苦为笑点；经历未独立证实。 |
